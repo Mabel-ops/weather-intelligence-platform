@@ -1,5 +1,5 @@
 // 气象行业情报监测平台 - 数据文件
-// 最后更新: 2026/12/18 06:14:22
+// 最后更新: 2026/12/19 05:55:17
 
 const MOCK_DATA = {
     "stats": {
@@ -11,11 +11,11 @@ const MOCK_DATA = {
     "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。Weather Channel等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
     "tocIntelligence": [
         {
-            "id": 1797574463075.6904,
+            "id": 1797659717619.7227,
             "title": "Flights by The Weather Channel launches for iPhone and iPad ",
             "company": "Weather Channel",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "Flights by The Weather Channel launches for iPhone and iPad&nbsp;&nbsp;9to5Mac",
@@ -25,11 +25,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462921.3157,
+            "id": 1797659717293.3816,
             "title": "Tomorrow.io adds $35 million to DeepSky funding round - Spac",
             "company": "Tomorrow.io",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "商业",
             "rating": "B",
             "summary": "Tomorrow.io adds $35 million to DeepSky funding round&nbsp;&nbsp;SpaceNews",
@@ -39,11 +39,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574463026.1658,
+            "id": 1797659717209.105,
             "title": "AccuWeather’s New Feature Helps Parents Dress Kids for the W",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "产品",
             "rating": "B",
             "summary": "AccuWeather’s New Feature Helps Parents Dress Kids for the Weather&nbsp;&nbsp;Yahoo",
@@ -53,11 +53,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462962.0227,
+            "id": 1797659717042.8704,
             "title": "A windy corner of New Mexico becomes a launchpad for one of ",
             "company": "气象公司",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "A windy corner of New Mexico becomes a launchpad for one of America’s fastest-growing jobs&nbsp;&nbsp;The Christian Science Monitor",
@@ -67,11 +67,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462999.3408,
+            "id": 1797659717546.0447,
             "title": "NASA’s Roman Space Telescope set to launch Sunday - AccuWeat",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "NASA’s Roman Space Telescope set to launch Sunday&nbsp;&nbsp;AccuWeather",
@@ -81,11 +81,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462786.0518,
+            "id": 1797659717252.6099,
             "title": "Weather intelligence unicorn Tomorrow.io expands Series F to",
             "company": "Tomorrow.io",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "AI",
             "rating": "B",
             "summary": "Weather intelligence unicorn Tomorrow.io expands Series F to $210 million with $35 million in new funding&nbsp;&nbsp;CTech",
@@ -95,11 +95,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574463221.0278,
+            "id": 1797659717161.4917,
             "title": "Artemis II: Weather ‘go’ for historic moon launch - AccuWeat",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "Artemis II: Weather ‘go’ for historic moon launch&nbsp;&nbsp;AccuWeather",
@@ -109,11 +109,25 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462389.3223,
+            "id": 1797659717227.3848,
+            "title": "SpaceX sets a rocket-reuse record with Falcon 9 launch - Acc",
+            "company": "AccuWeather",
+            "field": "ToC",
+            "date": "2026-12-19",
+            "type": "技术",
+            "rating": "B",
+            "summary": "SpaceX sets a rocket-reuse record with Falcon 9 launch&nbsp;&nbsp;AccuWeather",
+            "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWE0xbV8xQlhqTEV0NkMzX3VUN2ZpbDdEZEhZenlQcEJpME1JTnpZeWNZTjlFWjNycllnaXhkdm0zZEZGVWI2S2NVMS1JVE1CcGk4Q0YzWEs2SjFrV3pCZHNHWXdpSldvNG85MUtmR1hyWldVUVBTS2pUMkJrMEdNcUVMMXZmUzJtb3VzZzJSc1ZfdzhURHZBZW1FUEVtQmFTZS1RaE5zNA?oc=5",
+            "aiAnalysis": "AccuWeather的最新动态值得关注",
+            "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
+            "ratingReason": "行业动态，具有参考价值"
+        },
+        {
+            "id": 1797659716865.8555,
             "title": "New satellites launch to track ocean heat, drought and plant",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "New satellites launch to track ocean heat, drought and plant stress&nbsp;&nbsp;AccuWeather",
@@ -123,11 +137,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574463046.842,
+            "id": 1797659717363.383,
             "title": "NASA says it’s ‘go’ for Artemis II launch on April 1 - AccuW",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "NASA says it’s ‘go’ for Artemis II launch on April 1&nbsp;&nbsp;AccuWeather",
@@ -137,11 +151,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462967.6655,
+            "id": 1797659717676.362,
             "title": "When will NASA launch Artemis III, and when will humans land",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "When will NASA launch Artemis III, and when will humans land on the moon?&nbsp;&nbsp;AccuWeather",
@@ -151,11 +165,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462546.9434,
+            "id": 1797659717268.9119,
             "title": "NASA now eyes March for Artemis II launch after fueling test",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "NASA now eyes March for Artemis II launch after fueling test amid Florida cold&nbsp;&nbsp;AccuWeather",
@@ -165,11 +179,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462447.5977,
+            "id": 1797659716892.836,
             "title": "Weather delays NASA SpaceX Crew-12 astronaut launch - AccuWe",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "Weather delays NASA SpaceX Crew-12 astronaut launch&nbsp;&nbsp;AccuWeather",
@@ -179,11 +193,25 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462383.3972,
+            "id": 1797659716957.4478,
+            "title": "Kings of Leon Forge ‘Unlikely Partnership’ with Weather Chan",
+            "company": "Weather Channel",
+            "field": "ToC",
+            "date": "2026-12-19",
+            "type": "商业",
+            "rating": "B",
+            "summary": "Kings of Leon Forge ‘Unlikely Partnership’ with Weather Channel for ‘Cold Blue Dawn’ Lyric Video&nbsp;&nbsp;People.com",
+            "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejhrbHdnMG5OcmJaOFJ3SHJWQ21VM1gzRHFRUkNDYTFTTXJ3NWd0cDZSQlVLZDBBMVlVTVo5cGlHcUd1UDBsMllyTTV4NEJGNVRUY05sYXB3OFBIdUlwRkxoY09jaWZfZDJtRnlfeWJTMHZqWkpDZUl0UHduZXotaHlfWUN2aVVubFdLdlVyRjE3dUdI?oc=5",
+            "aiAnalysis": "Weather Channel的最新动态值得关注",
+            "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
+            "ratingReason": "行业动态，具有参考价值"
+        },
+        {
+            "id": 1797659716880.4475,
             "title": "The Skin Cancer Foundation and AccuWeather® Announce Partner",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "商业",
             "rating": "B",
             "summary": "The Skin Cancer Foundation and AccuWeather® Announce Partnership to Strengthen Public Understanding of the UV Index&nbsp;&nbsp;The Skin Cancer Foundat",
@@ -193,11 +221,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462385.6465,
+            "id": 1797659717173.233,
             "title": "AccuWeather and Disney Experiences Launch Disney Weather Che",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "AccuWeather and Disney Experiences Launch Disney Weather Check in New Global Agreement&nbsp;&nbsp;wdwmagic",
@@ -207,11 +235,11 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574463316.4153,
+            "id": 1797659717560.15,
             "title": "Disney, AccuWeather Launch Weather App for Theme Park Guests",
             "company": "AccuWeather",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "技术",
             "rating": "B",
             "summary": "Disney, AccuWeather Launch Weather App for Theme Park Guests&nbsp;&nbsp;BlogMickey.com",
@@ -221,30 +249,16 @@ const MOCK_DATA = {
             "ratingReason": "行业动态，具有参考价值"
         },
         {
-            "id": 1797574462736.87,
+            "id": 1797659717449.4973,
             "title": "West Siders Turn Out For Healthy Food Event As Windy City Ha",
             "company": "Windy",
             "field": "ToC",
-            "date": "2026-12-18",
+            "date": "2026-12-19",
             "type": "商业",
             "rating": "B",
             "summary": "West Siders Turn Out For Healthy Food Event As Windy City Harvest Gets Funding Boost&nbsp;&nbsp;Block Club Chicago",
             "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNODJuTWs1Y2VOWVpKRlh5WW5zZFNnZGRaQXZkTGsxcEFLSG5rS3o1dWh1NFZfZ3NBVkRWUHZhMjlvWU0wRUx0UHRzREtLS3lobl9kV3N2amxUaHpMUDBXcDVEQkZQUXpxZGNqdUdIUGVzSFZUcWNNNG1XVHNLeWl0N1h3WTVma1NLWDRsVjZRRkRtWUNQclRldHlsaXhQWkpoUEdRdEFUOUo4ekI4b3FqQ1NHUUxUNGQwelRibFVoX1ZyeW01TjdYNXdNb2g0Zw?oc=5",
             "aiAnalysis": "Windy的最新动态值得关注",
-            "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
-            "ratingReason": "行业动态，具有参考价值"
-        },
-        {
-            "id": 1797574463059.001,
-            "title": "Kings of Leon Forge ‘Unlikely Partnership’ with Weather Chan",
-            "company": "Weather Channel",
-            "field": "ToC",
-            "date": "2026-12-18",
-            "type": "商业",
-            "rating": "B",
-            "summary": "Kings of Leon Forge ‘Unlikely Partnership’ with Weather Channel for ‘Cold Blue Dawn’ Lyric Video&nbsp;&nbsp;People.com",
-            "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejhrbHdnMG5OcmJaOFJ3SHJWQ21VM1gzRHFRUkNDYTFTTXJ3NWd0cDZSQlVLZDBBMVlVTVo5cGlHcUd1UDBsMllyTTV4NEJGNVRUY05sYXB3OFBIdUlwRkxoY09jaWZfZDJtRnlfeWJTMHZqWkpDZUl0UHduZXotaHlfWUN2aVVubFdLdlVyRjE3dUdI?oc=5",
-            "aiAnalysis": "Weather Channel的最新动态值得关注",
             "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
             "ratingReason": "行业动态，具有参考价值"
         },
@@ -273,20 +287,6 @@ const MOCK_DATA = {
             "summary": "Data comes with '80s nostalgia in The Weather Channel app's new feature&nbsp;&nbsp;The Atlanta Journal-Constitution",
             "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUQ3ZDRjNkRLQTdub0xyU1VBMThuNHk5X1MwaFlfZ2FZRV9lNXdJSFpqX2U1S2dwU19lS1k1N3BiREROREQwampEQk9BdlBtamZ2VHdQWnJBUjFZLUFEMFY2RGJSM2ZNeU9YcjgxTFB2alItZlhjR0RURHpjdHcxdW9rS1RHaXRsSEJUVXRROUVYT1c0dVV2UERndXFkbHE5QVBrRVF1Y2lEbVItcTM0?oc=5",
             "aiAnalysis": "Weather Channel的最新动态值得关注",
-            "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
-            "ratingReason": "行业动态，具有参考价值"
-        },
-        {
-            "id": 1797422677881.1125,
-            "title": "SpaceX sets a rocket-reuse record with Falcon 9 launch - Acc",
-            "company": "AccuWeather",
-            "field": "ToC",
-            "date": "2026-12-16",
-            "type": "技术",
-            "rating": "B",
-            "summary": "SpaceX sets a rocket-reuse record with Falcon 9 launch&nbsp;&nbsp;AccuWeather",
-            "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWE0xbV8xQlhqTEV0NkMzX3VUN2ZpbDdEZEhZenlQcEJpME1JTnpZeWNZTjlFWjNycllnaXhkdm0zZEZGVWI2S2NVMS1JVE1CcGk4Q0YzWEs2SjFrV3pCZHNHWXdpSldvNG85MUtmR1hyWldVUVBTS2pUMkJrMEdNcUVMMXZmUzJtb3VzZzJSc1ZfdzhURHZBZW1FUEVtQmFTZS1RaE5zNA?oc=5",
-            "aiAnalysis": "AccuWeather的最新动态值得关注",
             "impactOnMoji": "对墨迹天气的影响：建议持续跟踪该公司动态",
             "ratingReason": "行业动态，具有参考价值"
         },
@@ -714,11 +714,25 @@ const MOCK_DATA = {
     "tobIndustry": {
         "aviation": [
             {
-                "id": 1797574463319.1956,
+                "id": 1797659717495.4014,
+                "title": "Flight Weather Planning Process Lacks Goals To Assess Impact",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "技术",
+                "rating": "B",
+                "summary": "Flight Weather Planning Process Lacks Goals To Assess Impact&nbsp;&nbsp;Legis1",
+                "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrRUM3bXoyX3l2XzhXcXFRN1JhWUxuU0pRNlZkMlZxTGt1N2Q0Q0toaWVualdkMEtnb3ZJSXhoVGNYZUpHZTJDa2ljQTlPRDNFNmR2Qll1UGNWRHZ0aDEyX0xaQ2RpeGpOaVRsYjVRaG1kTVlCQ1N0NkxIRQ?oc=5",
+                "aiAnalysis": "aviation气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717370.2695,
                 "title": "New aviation weather system improves US air travel efficienc",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "New aviation weather system improves US air travel efficiency and safety&nbsp;&nbsp;University Corporation for Atmospheric Research (UCAR)",
@@ -728,11 +742,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463362.0105,
+                "id": 1797659717877.623,
                 "title": "A New Tool for Aviation Weather Forecasts - Flight Safety Fo",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "A New Tool for Aviation Weather Forecasts&nbsp;&nbsp;Flight Safety Foundation",
@@ -742,11 +756,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463140.949,
+                "id": 1797659717262.7732,
                 "title": "NOAA improves aviation forecasts to bolster U.S. air travel ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "NOAA improves aviation forecasts to bolster U.S. air travel efficiency, safety&nbsp;&nbsp;NOAA (.gov)",
@@ -756,11 +770,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463323.036,
+                "id": 1797659717030.2869,
                 "title": "New turbulence detection tool aims to make commercial flight",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "New turbulence detection tool aims to make commercial flight smoother&nbsp;&nbsp;National Weather Service (.gov)",
@@ -770,11 +784,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463187.7288,
+                "id": 1797659717484.3623,
                 "title": "Gallia County Commission announces grant award for airport's",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Gallia County Commission announces grant award for airport's weather observation system&nbsp;&nbsp;WV News",
@@ -784,11 +798,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463307.111,
+                "id": 1797659717031.278,
                 "title": "Replacing airport weather system a high priority for City of",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Replacing airport weather system a high priority for City of Brookhaven&nbsp;&nbsp;Daily Leader",
@@ -798,11 +812,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462578.912,
+                "id": 1797659717568.0435,
                 "title": "In-Flight Weather Radar Is Failing General Aviation - Genera",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "In-Flight Weather Radar Is Failing General Aviation&nbsp;&nbsp;General Aviation News",
@@ -812,11 +826,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462986.7515,
+                "id": 1797659717375.1638,
                 "title": "Vaisala confirms EUR 25 million airport weather modernizatio",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Vaisala confirms EUR 25 million airport weather modernization project in Indonesia&nbsp;&nbsp;Yahoo Finance",
@@ -826,11 +840,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462811.5764,
+                "id": 1797659717805.554,
                 "title": "Taiwan to boost flight safety with new system - Taipei Times",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Taiwan to boost flight safety with new system&nbsp;&nbsp;Taipei Times",
@@ -840,11 +854,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463161.771,
+                "id": 1797659717224.07,
                 "title": "IMSG: Final Workshop to review the Aviation Weather Pilot Pr",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "IMSG: Final Workshop to review the Aviation Weather Pilot Project in Viet Nam&nbsp;&nbsp;VATM",
@@ -854,11 +868,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463403.3723,
+                "id": 1797659717089.0034,
                 "title": "Alaska Aviation Weather Unit Updates Surface, SIGWX Charts -",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Alaska Aviation Weather Unit Updates Surface, SIGWX Charts&nbsp;&nbsp;AVweb",
@@ -868,11 +882,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462720.2563,
+                "id": 1797659717182.6013,
                 "title": "France Probes Weather Data Tampering After Surge in Polymark",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "France Probes Weather Data Tampering After Surge in Polymarket Bets&nbsp;&nbsp;Bloomberg.com",
@@ -882,11 +896,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462784.8708,
+                "id": 1797659717481.5784,
                 "title": "Advanced aviation weather system launched at IGI - The Times",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Advanced aviation weather system launched at IGI&nbsp;&nbsp;The Times of India",
@@ -896,11 +910,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463321.1692,
+                "id": 1797659717140.1738,
                 "title": "Union Minister Dr. Jitendra Singh inaugurates India’s first ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Union Minister Dr. Jitendra Singh inaugurates India’s first 'SkyCast' System at IGI Airport New Delhi; says India enters a new era of fog-free, weathe",
@@ -910,11 +924,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462670.627,
+                "id": 1797659716931.8586,
                 "title": "Aviation Weather Display (AWD) - Federal Aviation Administra",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Aviation Weather Display (AWD)&nbsp;&nbsp;Federal Aviation Administration (.gov)",
@@ -924,25 +938,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463388.413,
-                "title": "Delhi Airport: Weather Intelligence System SKYCAST - Rediff ",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "AI",
-                "rating": "B",
-                "summary": "Delhi Airport: Weather Intelligence System SKYCAST&nbsp;&nbsp;Rediff MoneyWiz",
-                "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkhMbk1lSW9HMDNIeGRhQmpRMlFFemo4Nm5MXzQzTVZOYXo2aHZyeHdXeGwtZWgzZHVmYTFzTmQ4UHFWb05fYWpMUl9mV2tnWVg1X0tqb0hYSVBTeWZoSExWNmdHakh3ci1jVGcxcTFYWEI4QVFQQVE2VVhnTW11LXpqNl84bF9YYUMwX1c0Y0pyM1FQeXI3cG9jdnZkNFFiSHpj0gGoAUFVX3lxTE80OTJSdmNsUmUtTDNXOS12eGNFRHhGaDV0VVVVTWNjWTl3WWRNM2dhYTNFWFhwN2xFZ2J3UXgzSDNCTlVSRHJaWURuZzdSVnZsYXdFVktVVVktRjRfaG80bndycXVGdE40MTlpMHpuOFhGLTNnRDNiSHZTenRJbWM1ZHdTUE9OOUNaamZtNlpQNC16QkZBTEZMOHhYSjF0WFZJU0hjcmNncw?oc=5",
-                "aiAnalysis": "aviation气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574462458.1655,
+                "id": 1797659717105.2175,
                 "title": "Aviation Weather Forecasting: A History of Enhancing Air Fli",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Aviation Weather Forecasting: A History of Enhancing Air Flight Safety&nbsp;&nbsp;NOAA (.gov)",
@@ -952,11 +952,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462526.8147,
+                "id": 1797659717620.2144,
                 "title": "Aviation Weather Center Information - National Weather Servi",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Aviation Weather Center Information&nbsp;&nbsp;National Weather Service (.gov)",
@@ -966,11 +966,25 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463174.7393,
+                "id": 1797659717761.1077,
+                "title": "Delhi Airport: Weather Intelligence System SKYCAST - Rediff ",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "AI",
+                "rating": "B",
+                "summary": "Delhi Airport: Weather Intelligence System SKYCAST&nbsp;&nbsp;Rediff Money",
+                "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkhMbk1lSW9HMDNIeGRhQmpRMlFFemo4Nm5MXzQzTVZOYXo2aHZyeHdXeGwtZWgzZHVmYTFzTmQ4UHFWb05fYWpMUl9mV2tnWVg1X0tqb0hYSVBTeWZoSExWNmdHakh3ci1jVGcxcTFYWEI4QVFQQVE2VVhnTW11LXpqNl84bF9YYUMwX1c0Y0pyM1FQeXI3cG9jdnZkNFFiSHpj0gGoAUFVX3lxTE80OTJSdmNsUmUtTDNXOS12eGNFRHhGaDV0VVVVTWNjWTl3WWRNM2dhYTNFWFhwN2xFZ2J3UXgzSDNCTlVSRHJaWURuZzdSVnZsYXdFVktVVVktRjRfaG80bndycXVGdE40MTlpMHpuOFhGLTNnRDNiSHZTenRJbWM1ZHdTUE9OOUNaamZtNlpQNC16QkZBTEZMOHhYSjF0WFZJU0hjcmNncw?oc=5",
+                "aiAnalysis": "aviation气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717300.223,
                 "title": "India's First SkyCast System: Revolutionizing Aviation Weath",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "India's First SkyCast System: Revolutionizing Aviation Weather Forecasting&nbsp;&nbsp;INSIGHTS IAS",
@@ -978,29 +992,15 @@ const MOCK_DATA = {
                 "aiAnalysis": "aviation气象领域的最新动态",
                 "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
                 "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574462993.1958,
-                "title": "Aviation Weather Initiative - National Environmental Satelli",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "技术",
-                "rating": "B",
-                "summary": "Aviation Weather Initiative&nbsp;&nbsp;National Environmental Satellite, Data, and Information Service (.gov)",
-                "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94V0pMZDlqV18zS0J1NFlFcFNCY2VZdkNhTzRxVkVTWlBNbEhoTGxES244bm9CbE1CLV9YQnIwc0VPQl83ZEE0Sm5GY0RXV2lDN0xicWRiXy0xTEZqc1lCWkN2WjFpZw?oc=5",
-                "aiAnalysis": "aviation气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
             }
         ],
         "energy": [
             {
-                "id": 1797574462879.6213,
+                "id": 1797659717411.7498,
                 "title": "China Uses AI Weather Forecasts to Cut Data Center Power Cos",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "China Uses AI Weather Forecasts to Cut Data Center Power Costs&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
@@ -1010,25 +1010,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463419.2742,
-                "title": "Wind power generation prediction model based on secondary re",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "技术",
-                "rating": "B",
-                "summary": "Wind power generation prediction model based on secondary reconstruction decomposition and CNN-Transformer-AcfPSO-BiLSTM in extreme weather conditions",
-                "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pS2dDbDAwRUlzc3ZxTjhwZ25Oc1gxMG5ZOWlPQ3poV0tRR1p0M01JRHNkSGlKeGpLd1ZtaWI5cWRTUTJrTWtfbXJtenY5WHY4NmVpeHB0aExMWGFNSWQ4?oc=5",
-                "aiAnalysis": "energy气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574462873.832,
+                "id": 1797659717918.9038,
                 "title": "Solar Energy and Weather: How AccuWeather's Irradiance Data ",
                 "company": "AccuWeather",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Solar Energy and Weather: How AccuWeather's Irradiance Data Helps Operators Maximize Generation Forecasting Accuracy&nbsp;&nbsp;AccuWeather",
@@ -1038,11 +1024,25 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462638.2183,
+                "id": 1797659717881.167,
+                "title": "Wind power generation prediction model based on secondary re",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "技术",
+                "rating": "B",
+                "summary": "Wind power generation prediction model based on secondary reconstruction decomposition and CNN-Transformer-AcfPSO-BiLSTM in extreme weather conditions",
+                "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pS2dDbDAwRUlzc3ZxTjhwZ25Oc1gxMG5ZOWlPQ3poV0tRR1p0M01JRHNkSGlKeGpLd1ZtaWI5cWRTUTJrTWtfbXJtenY5WHY4NmVpeHB0aExMWGFNSWQ4?oc=5",
+                "aiAnalysis": "energy气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717302.8945,
                 "title": "Sup3r: Super-Resolution for Renewable Energy Resource Data -",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Sup3r: Super-Resolution for Renewable Energy Resource Data&nbsp;&nbsp;nlr.gov",
@@ -1052,11 +1052,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463070.5222,
+                "id": 1797659717722.572,
                 "title": "Renewable energy market urged to ‘expect the worst’ as El Ni",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Renewable energy market urged to ‘expect the worst’ as El Niño intensifies extreme weather threat&nbsp;&nbsp;Renewable Energy Magazine",
@@ -1066,11 +1066,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463169.7327,
+                "id": 1797659717879.2515,
                 "title": "El Niño Threatens Renewable Energy Projects As Extreme Weath",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "El Niño Threatens Renewable Energy Projects As Extreme Weather Losses Rise Globally, Tokio Marine GX Warns&nbsp;&nbsp;SolarQuarter",
@@ -1080,11 +1080,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462727.6436,
+                "id": 1797659717602.2056,
                 "title": "Weather derivatives gain traction as renewable energy expand",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Weather derivatives gain traction as renewable energy expands&nbsp;&nbsp;Hedgeweek",
@@ -1094,11 +1094,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462742.7273,
+                "id": 1797659717927.1882,
                 "title": "Beyond Solar Panels: Why Data is Becoming the New Fuel - Ope",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Beyond Solar Panels: Why Data is Becoming the New Fuel&nbsp;&nbsp;Open Magazine",
@@ -1108,11 +1108,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462761.9023,
+                "id": 1797659717682.0693,
                 "title": "Seizing the opportunity to do data centres right - Climate C",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Seizing the opportunity to do data centres right&nbsp;&nbsp;Climate Council",
@@ -1122,11 +1122,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462772.9468,
+                "id": 1797659717245.0781,
                 "title": "Alberta moves to stop data centres from using renewable ener",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Alberta moves to stop data centres from using renewable energy&nbsp;&nbsp;Canada's National Observer",
@@ -1136,11 +1136,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463318.9236,
+                "id": 1797659717126.8074,
                 "title": "Generative High-Resolution Ensemble Weather Forecast Support",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Generative High-Resolution Ensemble Weather Forecast Supports Renewable Energy Planning and Operation&nbsp;&nbsp;AGU Publications",
@@ -1150,11 +1150,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463219.0803,
+                "id": 1797659717386.5054,
                 "title": "Clean energy more reliable than fossil fuel power, data show",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Clean energy more reliable than fossil fuel power, data shows&nbsp;&nbsp;Environmental Defense Fund",
@@ -1164,11 +1164,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462936.0347,
+                "id": 1797659717322.2908,
                 "title": "U.S. Solar and Wind Growth in 2025 - Climate Central",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "U.S. Solar and Wind Growth in 2025&nbsp;&nbsp;Climate Central",
@@ -1178,11 +1178,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462985.988,
+                "id": 1797659717929.1958,
                 "title": "Report: How climate insights drive a more reliable renewable",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Report: How climate insights drive a more reliable renewable energy transition&nbsp;&nbsp;World Meteorological Organization WMO",
@@ -1192,11 +1192,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462520.687,
+                "id": 1797659717219.4211,
                 "title": "Space data that stabilises renewable energy grids | RESPONDE",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Space data that stabilises renewable energy grids | RESPONDENT Project | Results in Brief | HORIZON&nbsp;&nbsp;CORDIS",
@@ -1206,11 +1206,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463438.9731,
+                "id": 1797659717271.5515,
                 "title": "Energy companies incorporating weather data into operations ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Energy companies incorporating weather data into operations&nbsp;&nbsp;Midland Reporter-Telegram",
@@ -1220,11 +1220,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462585.3813,
+                "id": 1797659717180.7498,
                 "title": "High-impact weather effects on wind and solar power systems ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "High-impact weather effects on wind and solar power systems under future climate scenarios in China&nbsp;&nbsp;Nature",
@@ -1234,11 +1234,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462622.0098,
+                "id": 1797659717196.0295,
                 "title": "Assessing renewable wind and solar energy yield with gridded",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Assessing renewable wind and solar energy yield with gridded climate datasets&nbsp;&nbsp;Nature",
@@ -1248,11 +1248,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463461.028,
+                "id": 1797659717680.4338,
                 "title": "Multi-threshold time series analysis enables characterizatio",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Multi-threshold time series analysis enables characterization of variable renewable energy droughts in Europe&nbsp;&nbsp;Nature",
@@ -1262,11 +1262,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463195.7227,
+                "id": 1797659717803.2166,
                 "title": "Towards resilient renewable energy deployment in Africa thro",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Towards resilient renewable energy deployment in Africa through a weather-aware optimization framework&nbsp;&nbsp;Nature",
@@ -1278,11 +1278,11 @@ const MOCK_DATA = {
         ],
         "subway": [
             {
-                "id": 1797574462964.3845,
+                "id": 1797659717507.039,
                 "title": "Severe weather map: Track storms in real time across New Eng",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Severe weather map: Track storms in real time across New England&nbsp;&nbsp;The Boston Globe",
@@ -1292,11 +1292,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463070.6804,
+                "id": 1797659718003.4106,
                 "title": "Charlotte Metro weather forecast for June 17, 2026 -- 7 p.m.",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Charlotte Metro weather forecast for June 17, 2026 -- 7 p.m. update&nbsp;&nbsp;WBTV",
@@ -1306,11 +1306,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463028.0652,
+                "id": 1797659717917.4626,
                 "title": "More frigid temps expected in Carolinas: What we know - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "More frigid temps expected in Carolinas: What we know&nbsp;&nbsp;WBTV",
@@ -1320,11 +1320,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463036.1,
+                "id": 1797659717563.3713,
                 "title": "Ice takes center stage as winter storm expected in Carolinas",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Ice takes center stage as winter storm expected in Carolinas. Latest forecast here.&nbsp;&nbsp;WBTV",
@@ -1334,39 +1334,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463467.4805,
-                "title": "Near-record breaking temps expected in Carolinas to end week",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "技术",
-                "rating": "B",
-                "summary": "Near-record breaking temps expected in Carolinas to end week&nbsp;&nbsp;WBTV",
-                "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT0kwOHlrQldGT1RQajNmaWZHZ1hPMmhDdFRGUlhHc3doV05nbjRoVEhwOHh2X2RQTFhpSVI4X0hOSmI3ZXdoY3JTRzNQYS1sVndYRlVCOWZ6MFladEFPQ2thNWhFWDNPME4tYzZheFNUY2x3NElTVnhzUHA1THh3b0xhRC1MS1hzWGNKX3dnci3SAaQBQVVfeXFMTWJFUG1tYlhWalpRdUkyQ255NklJdEJHZWVOTEU4ejhJOUhHT2VRMFN3Y2pTRkNEUXpNSWluVXk3ZDR2ZkJlNGpvU01mTG13NDZjd3RweXFQOVJZNGViekszSjBfa2hfOW1HRFJiaGpUMTU1MTBTbHpGX3laUkxHbkpRRUxwVUprM2V0cXV2SUJLNXV2NEhrdXZ5czgtV1pEb2JPQ0w?oc=5",
-                "aiAnalysis": "subway气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574462719.6897,
-                "title": "Winter storm headed for Carolinas this weekend: Latest forec",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "技术",
-                "rating": "B",
-                "summary": "Winter storm headed for Carolinas this weekend: Latest forecast here&nbsp;&nbsp;WBTV",
-                "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNal9OMDdfZ2x6TGRWUEZtOTNIbDh6bk12allCbUhrRm5mNWY3ak5wbkdwdjZlN2gzZHNVOVdobFNIQVB1MlBJQmxFV1J0SVRBaGNPcWVrWkJzTkZybG9CYXQwbjdoOEpDd0RWa1RzYWxPby0tdENvS2JLcERGV3RGS3pRTFBUZkJ6UWVwalczVEJQREVyWEhOdlZOVm3SAbABQVVfeXFMUHZ4aWtvUGFzby1aa3YxR1RWNlp2ZUpMVWFHXzNyZW1UNnZWeVB2eVYtQUtRZkppTG81QVdGZDdNeTBkaHlkUk1GRnRKOVlCT25MSlB6UTdNUlBrWV9FZk8tSGk5WXNJNTRsUk1CUXRsVUN3Yl9LNmhDNlVkN1lqVXF2dTZiTExCQ2wySDFsdFdGcUZtZVlKQ2otVGQ0VE1jTFVlX1FRanBrdzNzZTl0WEQ?oc=5",
-                "aiAnalysis": "subway气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574463149.3652,
+                "id": 1797659717890.5557,
                 "title": "Wintry mix likely this weekend for the Carolinas - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Wintry mix likely this weekend for the Carolinas&nbsp;&nbsp;WBTV",
@@ -1376,11 +1348,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463396.0923,
+                "id": 1797659717467.5798,
                 "title": "Round of rains, few thunderstorms expected for Carolinas on ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Round of rains, few thunderstorms expected for Carolinas on Saturday&nbsp;&nbsp;WBTV",
@@ -1390,11 +1362,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462671.313,
+                "id": 1797659717834.1426,
                 "title": "Carolinas expected to be cold, rainy on Thursday - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "AI",
                 "rating": "B",
                 "summary": "Carolinas expected to be cold, rainy on Thursday&nbsp;&nbsp;WBTV",
@@ -1404,11 +1376,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462679.4534,
+                "id": 1797659717578.7026,
                 "title": "Wintertime temps have returned to Carolinas: What to know - ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Wintertime temps have returned to Carolinas: What to know&nbsp;&nbsp;WBTV",
@@ -1418,11 +1390,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463173.9172,
+                "id": 1797659717835.6284,
                 "title": "Impactful ice storm headed for Carolinas: Latest timeline, f",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Impactful ice storm headed for Carolinas: Latest timeline, forecast here&nbsp;&nbsp;WBTV",
@@ -1432,11 +1404,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463023.9236,
+                "id": 1797659717130.0122,
                 "title": "Here’s the Charlotte Metro weather forecast leading up to Me",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Here’s the Charlotte Metro weather forecast leading up to Memorial Day weekend&nbsp;&nbsp;WBTV",
@@ -1446,11 +1418,25 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463096.0315,
+                "id": 1797659717690.6423,
+                "title": "Warmer temps in Carolinas to end week before cold front arri",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "技术",
+                "rating": "B",
+                "summary": "Warmer temps in Carolinas to end week before cold front arrives&nbsp;&nbsp;WBTV",
+                "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzBzY3U3dDVGNlpSZzBrSjMzZmZzOW9MQmI4TldHQkY2ZTVCU1hINEtKbkVGcURVTmJ5YzFfR2Z5X0ZBRkhVOFJPMVFRdm1XT2xORTlzbEJxX2Fmbkk2dHhXRmhNN2ZTdXBwa1hEcnpZbkhGN2hPR3FjS2lPaWQ0amZRR2Z1Um53dDdGSnc1WnhlMFRy0gGoAUFVX3lxTE5IZ2J6ajRKdk1SdGRwS1RfNFItWGIxbTJGV1BqdXpSMDd3MFFySU4xdE5IWjFPSHpXaTM5Z3JrNmE3WVZQRHJ3aUtNNWV0clFXTFd3Nkpwa01xYk9WaDB0RjBOalBybVdDVndueENZT2l3aUVOLUU5M19xY0JoaXFueHFhQURON1JhSjdZRFRLVjlENzJrWDdENW1sWXdNUWhhMENYWlRmdg?oc=5",
+                "aiAnalysis": "subway气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717469.6025,
                 "title": "Breezy, dry conditions expected for Carolinas for New Year’s",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Breezy, dry conditions expected for Carolinas for New Year’s Eve&nbsp;&nbsp;WBTV",
@@ -1460,11 +1446,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462744.7017,
+                "id": 1797659717167.2144,
                 "title": "Ice storm warning for Charlotte is first in 20 years - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Ice storm warning for Charlotte is first in 20 years&nbsp;&nbsp;WBTV",
@@ -1474,11 +1460,25 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463454.9768,
+                "id": 1797659717489.7405,
+                "title": "Near record breaking warmth expected in Carolinas for Christ",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "技术",
+                "rating": "B",
+                "summary": "Near record breaking warmth expected in Carolinas for Christmas Eve&nbsp;&nbsp;WBTV",
+                "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDU4SWVEMGNXOHdKTjFET2ZxMDlfWVpocEplX3Jsc0lKX2NjdHJuNG5jaVhEX1dSUklwS205WFB1cjduZVZsR05kb1JWYzd1ZWJjbm10TkVYem03MVBLQ3J2UlI3al9NRUo3bHZUWnZaZElldzV2SXNTVlhkNVhWNEsxaWlpMTJDWXhPT2U2NmNRdFh4TTBubdIBrAFBVV95cUxOc1NMQ3NqTzU4SklEUmlYazR3UElmQ2NhN3ViS2ZaaHZGLXRkQXQ4dDd5b3BYRmFUWk8tZUFaeVNhNWlsQllQZF9ENFpNdHVkT0d2anY4cmJaOUlNQjY1dnFaQTNMMm8xdW9BWl84aHJqLTZ1M1QxY3cyUjRmSm5LSDBNb241N05Nd2pid0U1bThvWFlYMTFkZS1VR291WnBjUTVkdjk0YVNvWVc2?oc=5",
+                "aiAnalysis": "subway气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717402.1443,
                 "title": "Marrickville Metro Weather Forecast | Today's Local Weather ",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Marrickville Metro Weather Forecast | Today's Local Weather Forecast&nbsp;&nbsp;Weatherzone",
@@ -1488,11 +1488,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463509.5833,
+                "id": 1797659717418.1506,
                 "title": "Warm weekend ahead for Carolinas: What to know - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Warm weekend ahead for Carolinas: What to know&nbsp;&nbsp;WBTV",
@@ -1502,11 +1502,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574463234.9607,
+                "id": 1797659717228.731,
                 "title": "Winter storm could bring hazards like power outages, dangero",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Winter storm could bring hazards like power outages, dangerous road conditions in Charlotte Metro&nbsp;&nbsp;WBTV",
@@ -1516,25 +1516,11 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462786.703,
-                "title": "Another warm-up on the way for Carolinas: What we know - WBT",
-                "company": "气象公司",
-                "field": "ToB",
-                "date": "2026-12-18",
-                "type": "技术",
-                "rating": "B",
-                "summary": "Another warm-up on the way for Carolinas: What we know&nbsp;&nbsp;WBTV",
-                "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREJOQ1pveFk4UlAwSV9YX1RhVGNjV3pCd0pUd1JBTnZ5VUpkUDlQZHpPRWE5REJSZmJIRFJ0WFFYbXIzYWgxUnVyblVBOVoxdzFPOGdwTm9aVHB3S0N4SE1tTm9sZGlPY3F0SGp3czVJaW1hRDVXYWE0ZGxjdVlrT9IBlAFBVV95cUxPYk9KRlFOM2trQWQxVnREY0l2N2tWSjFONHJhUmlqMjdscVd3MkNNWUY2REVYSV8tZjkwM3k5RWx0RlllWVFOWUtrU2ZIM3ZvaEZyMVppX2RHQXhGYktXYkRZZ0VnVHR5ZDQtR2pLYUdjUUdsVk1kU1M4TW5Ta0RUb1dFVE01RVp6RjJDcUx4NWtJaVRn?oc=5",
-                "aiAnalysis": "subway气象领域的最新动态",
-                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
-                "ratingReason": "行业动态，具有参考价值"
-            },
-            {
-                "id": 1797574463110.7065,
+                "id": 1797659717750.6213,
                 "title": "Mid-week cold front to bring big changes to Carolinas - WBTV",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Mid-week cold front to bring big changes to Carolinas&nbsp;&nbsp;WBTV",
@@ -1544,15 +1530,29 @@ const MOCK_DATA = {
                 "ratingReason": "行业动态，具有参考价值"
             },
             {
-                "id": 1797574462634.6038,
+                "id": 1797659717264.0276,
                 "title": "Record-setting heat expected in Carolinas: What we know - WB",
                 "company": "气象公司",
                 "field": "ToB",
-                "date": "2026-12-18",
+                "date": "2026-12-19",
                 "type": "技术",
                 "rating": "B",
                 "summary": "Record-setting heat expected in Carolinas: What we know&nbsp;&nbsp;WBTV",
                 "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1JhMkJmWFZlWXFMZDNFYnh3d1VCamNxYzQ3STU0d3ItU0pGbU9NMVNGZk4wY0lKZHFYd1NNVGdiZjBNaFd4S1pCdUFhSHV5M1ZGTVgzSkNHWnRJUHV5X1hXenhPa2tUVmtvMW55bXdPQUY5alhsTDhja2pBdE5hek1nanlDaUQwdl9rcdIBoAFBVV95cUxOR0gxNi1UMGk1WjhEb2x5Tk5Uc3NTcE5nOVQ3ckdDTjd1Q0dWaWxWd0IwSnJZdU9vMWVsMGlXZVJjV2padzRBTmNBekp0RjBlc05GTUgtcENWbW4tektvZlRNZUlpNGxIM1NBb3VIRHpTZFhHUmY5R0xvTHNBQkhSYWE2Q3JQVzhYYjM3ZUNOcUVzMWhwa1RKZTdQV1pzMTJW?oc=5",
+                "aiAnalysis": "subway气象领域的最新动态",
+                "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
+                "ratingReason": "行业动态，具有参考价值"
+            },
+            {
+                "id": 1797659717622.9187,
+                "title": "When will peak fall foliage arrive in Baltimore metro? Weath",
+                "company": "气象公司",
+                "field": "ToB",
+                "date": "2026-12-19",
+                "type": "技术",
+                "rating": "B",
+                "summary": "When will peak fall foliage arrive in Baltimore metro? Weather Talk&nbsp;&nbsp;WBAL-TV",
+                "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR3lNSE50RHZMTk02bEY1dFR0ZTg3U1R4MzF0WEVZdEhtM0ZnRTd2QWctS2ptRmZ1Vnk4WFZjRkdrUUdoQS1BN2x3bGxXVXJuMDBfWklaeG9TVUYtb2ZhMHJsN1d3ekZlQjE0UmJPcFZzemNkbWpBYW00N0lRZVlkS0tSa3NrYm82Tnc?oc=5",
                 "aiAnalysis": "subway气象领域的最新动态",
                 "impactOnMoji": "对墨迹天气的影响：可关注ToB业务拓展机会",
                 "ratingReason": "行业动态，具有参考价值"
